@@ -1,0 +1,283 @@
+{
+  "name": "eFootball",
+  "domain": "efootball.one",
+  "slug": "efootball",
+  "genre": "Soccer Sports",
+  "iframeUrl": "/game/index.html",
+  "embedUrl": "https://html5.gamemonetize.co/7vydxmim8r289apeby6tftyo9sy8hz7v/",
+  "embedSource": "GameMonetize - Super Simple Soccer",
+  "seo": {
+    "title": "eFootball Online - Free Browser Game",
+    "description": "Play eFootball online as a simple browser soccer game with no download from this site. Move, tackle, shoot, and chase quick match wins.",
+    "keywords": [
+      "eFootball",
+      "eFootball online",
+      "eFootball free",
+      "soccer sports",
+      "browser game",
+      "free online game"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Play eFootball Online",
+    "heroSubtitle": "Open eFootball in your browser and start playing through a local game page.",
+    "lede": "eFootball is a browser soccer play page for quick matches, simple controls, and football action without installing an app from this site.",
+    "stats": [
+      {
+        "value": "Quick",
+        "label": "Browser Play"
+      },
+      {
+        "value": "Simple",
+        "label": "Controls"
+      },
+      {
+        "value": "0",
+        "label": "Downloads Needed"
+      },
+      {
+        "value": "Free",
+        "label": "Game Access"
+      }
+    ],
+    "about": {
+      "kicker": "What is eFootball?",
+      "headline": "A straightforward soccer game for quick browser matches.",
+      "paragraph1": "eFootball is a browser soccer play page for quick matches, simple controls, and football action without installing an app from this site.",
+      "paragraph2": "Move into space, time tackles carefully, and shoot when you have a clear angle. It is easy to start, but better positioning makes a real difference."
+    },
+    "howToPlay": {
+      "headline": "How to play eFootball",
+      "subheading": "Start with the basics, then improve through cleaner decisions."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Game",
+        "desc": "Use the local play route and let the soccer game load in the iframe."
+      },
+      {
+        "icon": "eye",
+        "title": "Move Into Space",
+        "desc": "Control your player, stay near the ball, and avoid chasing without a plan."
+      },
+      {
+        "icon": "zap",
+        "title": "Win Possession",
+        "desc": "Use tackles or pressure at the right moment instead of rushing every challenge."
+      },
+      {
+        "icon": "target",
+        "title": "Aim Your Shot",
+        "desc": "Shoot when you have space and a useful angle toward goal."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Play the Match",
+        "desc": "Keep the tempo steady and look for the next chance before time runs out."
+      }
+    ],
+    "categories": [
+      {
+        "name": "Movement",
+        "icon": "move",
+        "color": "#10b981",
+        "bg": "#d1fae5",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Tackles",
+        "icon": "target",
+        "color": "#f59e0b",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Shooting",
+        "icon": "zap",
+        "color": "#3b82f6",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Matches",
+        "icon": "timer",
+        "color": "#8b5cf6",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Practice",
+        "icon": "check-circle",
+        "color": "#ef4444",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Instant Browser Play",
+        "desc": "Open the match from the browser without installing an app from this site."
+      },
+      {
+        "icon": "target",
+        "title": "Simple Soccer Goals",
+        "desc": "Move, tackle, pass, and shoot through easy-to-read match situations."
+      },
+      {
+        "icon": "timer",
+        "title": "Short Matches",
+        "desc": "Quick rounds make it easy to play one match during a break."
+      },
+      {
+        "icon": "device",
+        "title": "Keyboard Friendly",
+        "desc": "The selected soccer embed supports desktop play with clear controls."
+      },
+      {
+        "icon": "shield",
+        "title": "Independent Page",
+        "desc": "The copy avoids official league, club, or app-store claims."
+      },
+      {
+        "icon": "refresh",
+        "title": "Skill Improvement",
+        "desc": "Better spacing and timing make each replay feel more controlled."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is eFootball?",
+        "a": "eFootball is an independent browser play page for a simple soccer game embedded through a local route."
+      },
+      {
+        "q": "Is eFootball free to play?",
+        "a": "Yes, the embedded game can be opened from this site without a payment step on the page."
+      },
+      {
+        "q": "Do I need to download a football app?",
+        "a": "No. This page loads a browser game through /game/index.html."
+      },
+      {
+        "q": "What are the basic controls?",
+        "a": "Move your player, tackle or sprint, and shoot when you have a clear chance. The game screen shows the active controls."
+      },
+      {
+        "q": "Is this an official eFootball release?",
+        "a": "No. This page is an independent browser game page and does not claim official publisher, club, or league status."
+      },
+      {
+        "q": "Can I play on mobile?",
+        "a": "Some mobile browsers may load the game, but desktop keyboard play is usually the clearest experience."
+      }
+    ],
+    "cta": {
+      "headline": "Ready to play eFootball?",
+      "subtext": "Open the browser game page and start a quick session."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three simple steps to start playing",
+    "steps": [
+      {
+        "title": "Open the Game",
+        "desc": "Use the local play route and let the soccer game load in the iframe."
+      },
+      {
+        "title": "Move Into Space",
+        "desc": "Control your player, stay near the ball, and avoid chasing without a plan."
+      },
+      {
+        "title": "Aim Your Shot",
+        "desc": "Shoot when you have space and a useful angle toward goal."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "What is eFootball?",
+        "a": "eFootball is an independent browser play page for a simple soccer game embedded through a local route."
+      },
+      {
+        "q": "Is eFootball free to play?",
+        "a": "Yes, the embedded game can be opened from this site without a payment step on the page."
+      },
+      {
+        "q": "Do I need to download a football app?",
+        "a": "No. This page loads a browser game through /game/index.html."
+      },
+      {
+        "q": "What are the basic controls?",
+        "a": "Move your player, tackle or sprint, and shoot when you have a clear chance. The game screen shows the active controls."
+      },
+      {
+        "q": "Is this an official eFootball release?",
+        "a": "No. This page is an independent browser game page and does not claim official publisher, club, or league status."
+      },
+      {
+        "q": "Can I play on mobile?",
+        "a": "Some mobile browsers may load the game, but desktop keyboard play is usually the clearest experience."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "eFootball is easiest to enjoy when you learn the main loop first and then focus on better timing and cleaner choices.",
+    "steps": [
+      {
+        "title": "Open the Game",
+        "desc": "Use the local play route and let the soccer game load in the iframe."
+      },
+      {
+        "title": "Move Into Space",
+        "desc": "Control your player, stay near the ball, and avoid chasing without a plan."
+      },
+      {
+        "title": "Win Possession",
+        "desc": "Use tackles or pressure at the right moment instead of rushing every challenge."
+      },
+      {
+        "title": "Aim Your Shot",
+        "desc": "Shoot when you have space and a useful angle toward goal."
+      },
+      {
+        "title": "Play the Match",
+        "desc": "Keep the tempo steady and look for the next chance before time runs out."
+      }
+    ],
+    "mechanic": "Move into space, time tackles carefully, and shoot when you have a clear angle. It is easy to start, but better positioning makes a real difference.",
+    "difficultyProgression": "Early play is about learning the controls. Later sessions reward patience, planning, and avoiding rushed decisions.",
+    "tips": [
+      "Do not sprint out of position unless you can reach the ball.",
+      "Take shots from open angles instead of forcing crowded attempts.",
+      "Use tackles when close enough to challenge cleanly.",
+      "After losing possession, recover space before pressing again."
+    ]
+  },
+  "blog": {
+    "headline": "eFootball Tips and Browser Play Guide",
+    "subheading": "Practical notes for smoother sessions.",
+    "introParagraph": "This guide keeps eFootball simple: learn the controls, understand the main objective, and improve one decision at a time.",
+    "posts": [
+      {
+        "title": "How to start eFootball without overthinking it",
+        "excerpt": "Focus on the first few actions, learn what changes after each move, and keep the session relaxed.",
+        "date": "2026-05-12",
+        "readTime": "3 min read"
+      },
+      {
+        "title": "Common eFootball mistakes to avoid",
+        "excerpt": "Most early mistakes come from rushing. Slow down, look at the next option, and make the board or field easier to read.",
+        "date": "2026-05-12",
+        "readTime": "4 min read"
+      },
+      {
+        "title": "Why short browser sessions work well for eFootball",
+        "excerpt": "A quick session is enough to learn one pattern, test one upgrade order, or improve one match habit.",
+        "date": "2026-05-12",
+        "readTime": "3 min read"
+      }
+    ]
+  }
+}
